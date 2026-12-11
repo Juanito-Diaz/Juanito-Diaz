@@ -59,3 +59,15 @@ Enfocado en buenas prácticas, arquitecturas limpias y experiencias de usuario f
 ![Biome](https://img.shields.io/badge/Biome-60A5FA?style=for-the-badge&logo=biome&logoColor=white)
 
 </div>
+
+---
+
+### 🐍 Contribuciones
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Juanito-Diaz/Juanito-Diaz/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Juanito-Diaz/Juanito-Diaz/output/github-snake.svg" />
+    <img alt="Animación de serpiente de contribuciones" src="https://raw.githubusercontent.com/Juanito-Diaz/Juanito-Diaz/output/github-snake.svg" />
+  </picture>
+</div>
